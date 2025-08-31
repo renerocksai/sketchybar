@@ -2,6 +2,8 @@
 
 "Forked" from <https://github.com/FelixKratz/dotfiles>.
 
+![screenshot](./screenshot.webp)
+
 ## Setup
 
 The present config for sketchybar is done entirely in lua (and some C), using
